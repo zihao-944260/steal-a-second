@@ -1,4 +1,0 @@
-{
- "compilerOptions":{"strict":true,"target":"es2018","module":"none","outFile":"minigame/game.js","noEmitOnError":true},
- "files":["src/run.ts","src/iso.ts","src/stride.ts","src/view.ts","src/wechat.ts"]
-}
