@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /Users/duan/Desktop/steal-a-second && cat package.json && echo \"--- preview.json ---\" && cat preview.json && echo \"--- wechatgame.json ---\" && cat wechatgame.json && echo \"--- .creator ---\" && find .creator settings profiles -type f | sort)",
+      "Bash(cd /Users/duan/Desktop/steal-a-second && find assets -type f | grep -v \"\\\\.meta\" | head -100 && echo \"---DOCS---\" && find docs -type f | head -30 && echo \"---TOOLS---\" && find tools -type f | head -30 && echo \"---TESTS---\" && find tests -type f | head -30)",
+      "Bash(cd /Users/duan/Desktop/steal-a-second && ls -la assets/pool assets/src/pool 2>&1 && echo \"--- git log ---\" && git log --oneline -20 && echo \"--- status ---\" && git status --short | head -60)",
+      "Bash(orca orchestration check --terminal term_cbb7d2bc-c525-4305-9993-a30ce0e55ddb 2>&1 | head -80)",
+      "Bash(cd /Users/duan/Desktop/steal-a-second && orca orchestration check --terminal term_c0f766b8-d2cc-44c8-ba9a-849ab86ba0ba 2>&1 | head -200)",
+      "Bash(cd /Users/duan/Desktop/steal-a-second/tools/pixelfx && ls -la && echo \"---\" && cat install.txt 2>/dev/null | head -40)",
+      "Bash(ls -d /private/var/folders/th/btrrmvyn4nv4n4y2tzh26lkr0000gn/T/tmp.*/pixelfx 2>/dev/null; echo \"exit=$?\")",
+      "Bash(U=/private/var/folders/th/btrrmvyn4nv4n4y2tzh26lkr0000gn/T/tmp.PPc3iswERl/pixelfx; git -C \"$U\" rev-parse HEAD; echo \"---FX SRC---\"; ls \"$U/src/fx/projectiles/\" \"$U/src/fx/arcane/\" 2>&1 | head -40)",
+      "Bash(cd /Users/duan/Desktop/steal-a-second/tools/pixelfx && orca orchestration reply --from term_cbb7d2bc-c525-4305-9993-a30ce0e55ddb --id msg_a71abcf1b29d --body-file .reply-a71a.md 2>&1 | tail -3 && rm -f .reply-a71a.md .reply-4987.md && echo cleaned)"
+    ]
+  }
+}
